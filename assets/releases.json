@@ -1,0 +1,598 @@
+{
+    "generated_at": "2026-12-24T03:48:01+00:00",
+    "count": 48,
+    "latest": [
+        {
+            "product": "songguo-network-plus",
+            "platform": "windows",
+            "version": "1.3.180",
+            "file": "songguo-network-plus-windows-v1.3.180.zip",
+            "url": "/downloads/songguo-network-plus-windows-v1.3.180.zip",
+            "size_bytes": 76364092,
+            "sha1": "2517ffcf9c96833a30e9485878f882ebf63a1174",
+            "modified_at": "2026-12-20T02:50:00+00:00"
+        },
+        {
+            "product": "songguo-network-plus",
+            "platform": "other",
+            "version": "1.3.187",
+            "file": "songguo-network-plus_1.3.187_all.deb",
+            "url": "/downloads/songguo-network-plus_1.3.187_all.deb",
+            "size_bytes": 743770,
+            "sha1": "abdba330c6134ba0e16797e1a91736355b09e350",
+            "modified_at": "2026-12-21T20:00:56+00:00"
+        },
+        {
+            "product": "songguo-network-plus",
+            "platform": "android",
+            "version": "0.8.1",
+            "file": "songguo-network-plus-android-0.8.1.apk",
+            "url": "/downloads/songguo-network-plus-android-0.8.1.apk",
+            "size_bytes": 61920344,
+            "sha1": "03bc1ddc78dd2732fefb3476f878f404b039cf48",
+            "modified_at": "2026-12-20T02:53:43+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "windows",
+            "version": "1.3.200",
+            "file": "songguo-network-windows-v1.3.200.zip",
+            "url": "/downloads/songguo-network-windows-v1.3.200.zip",
+            "size_bytes": 76456153,
+            "sha1": "b2d9923f043b40901723d9964e7b312d56956cb9",
+            "modified_at": "2026-12-24T03:44:36+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "other",
+            "version": "1.3.187",
+            "file": "songguo-network-linux-v1.3.187.tar.gz",
+            "url": "/downloads/songguo-network-linux-v1.3.187.tar.gz",
+            "size_bytes": 745428,
+            "sha1": "c2f6202b801f5fbc79d1ecb873b7839bd58088e8",
+            "modified_at": "2026-12-21T20:00:52+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "android",
+            "version": "0.8.10",
+            "file": "songguo-network-android-0.8.10.apk",
+            "url": "/downloads/songguo-network-android-0.8.10.apk",
+            "size_bytes": 64673906,
+            "sha1": "301de02a82e28d3670880178a81849a05d448089",
+            "modified_at": "2026-12-21T10:09:34+00:00"
+        },
+        {
+            "product": "songguo-kefu",
+            "platform": "android",
+            "version": "1.0.6",
+            "file": "songguo-kefu-1.0.6.apk",
+            "url": "/downloads/songguo-kefu-1.0.6.apk",
+            "size_bytes": 377398,
+            "sha1": "eda52103720d23b878d88c78a469957d00920b05",
+            "modified_at": "2026-12-20T13:45:17+00:00"
+        },
+        {
+            "product": "songguo-admin",
+            "platform": "android",
+            "version": "1.0.0",
+            "file": "songguo-admin-android-1.0.0.apk",
+            "url": "/internal/admin/songguo-admin-android-1.0.0.apk",
+            "size_bytes": 74216,
+            "sha1": "3624780f242a831a331f960e81fb435c31c6c74e",
+            "modified_at": "2026-12-20T01:40:40+00:00"
+        },
+        {
+            "product": "songguo",
+            "platform": "windows",
+            "version": "1.15.0",
+            "file": "songguo-matrix-windows-v1.15.0.zip",
+            "url": "/downloads/songguo-matrix-windows-v1.15.0.zip",
+            "size_bytes": 205451138,
+            "sha1": "1146f77ba61b6e5c0be5d96f90d0b0202ba71be2",
+            "modified_at": "2026-12-24T01:57:28+00:00"
+        },
+        {
+            "product": "songguo",
+            "platform": "other",
+            "version": "1.2.2",
+            "file": "songguo-chuhai-linux-v1.2.2.tar.gz",
+            "url": "/downloads/songguo-chuhai-linux-v1.2.2.tar.gz",
+            "size_bytes": 38904344,
+            "sha1": "e199ddf82777e1de26abc5397b8032129ff2730e",
+            "modified_at": "2026-12-23T00:56:56+00:00"
+        },
+        {
+            "product": "songguo",
+            "platform": "android",
+            "version": "1.2.2",
+            "file": "songguo-chuhai-android-v1.2.2.apk",
+            "url": "/downloads/songguo-chuhai-android-v1.2.2.apk",
+            "size_bytes": 36999981,
+            "sha1": "109b357df9255d2efa6e39cb630e4940878d037f",
+            "modified_at": "2026-12-23T01:34:21+00:00"
+        }
+    ],
+    "items": [
+        {
+            "product": "songguo-network-plus",
+            "platform": "windows",
+            "version": "1.3.180",
+            "file": "songguo-network-plus-windows-v1.3.180.zip",
+            "url": "/downloads/songguo-network-plus-windows-v1.3.180.zip",
+            "size_bytes": 76364092,
+            "sha1": "2517ffcf9c96833a30e9485878f882ebf63a1174",
+            "modified_at": "2026-12-20T02:50:00+00:00"
+        },
+        {
+            "product": "songguo-network-plus",
+            "platform": "windows",
+            "version": "1.3.177",
+            "file": "songguo-network-plus-windows-v1.3.177.zip",
+            "url": "/downloads/songguo-network-plus-windows-v1.3.177.zip",
+            "size_bytes": 68411118,
+            "sha1": "8eb1d63dcd9191b199c381af0e9beae79f2fbb78",
+            "modified_at": "2026-12-19T13:57:42+00:00"
+        },
+        {
+            "product": "songguo-network-plus",
+            "platform": "other",
+            "version": "1.3.187",
+            "file": "songguo-network-plus_1.3.187_all.deb",
+            "url": "/downloads/songguo-network-plus_1.3.187_all.deb",
+            "size_bytes": 743770,
+            "sha1": "abdba330c6134ba0e16797e1a91736355b09e350",
+            "modified_at": "2026-12-21T20:00:56+00:00"
+        },
+        {
+            "product": "songguo-network-plus",
+            "platform": "other",
+            "version": "1.3.187",
+            "file": "songguo-network-plus_1.3.187_all.deb.sha256",
+            "url": "/downloads/songguo-network-plus_1.3.187_all.deb.sha256",
+            "size_bytes": 103,
+            "sha1": "6766be7c90865775bfdd0e9bbca0beb3dba43fe1",
+            "modified_at": "2026-12-21T20:01:04+00:00"
+        },
+        {
+            "product": "songguo-network-plus",
+            "platform": "other",
+            "version": "1.3.184",
+            "file": "songguo-network-plus_1.3.184_all.deb",
+            "url": "/downloads/songguo-network-plus_1.3.184_all.deb",
+            "size_bytes": 711548,
+            "sha1": "7abbcc62e9691e53081465fa76ea82582b8b5863",
+            "modified_at": "2026-12-21T18:32:42+00:00"
+        },
+        {
+            "product": "songguo-network-plus",
+            "platform": "other",
+            "version": "1.3.184",
+            "file": "songguo-network-plus_1.3.184_all.deb.sha256",
+            "url": "/downloads/songguo-network-plus_1.3.184_all.deb.sha256",
+            "size_bytes": 103,
+            "sha1": "811c367506e57414bb47c5d1f8ba9b28bce60b78",
+            "modified_at": "2026-12-21T18:49:55+00:00"
+        },
+        {
+            "product": "songguo-network-plus",
+            "platform": "android",
+            "version": "0.8.1",
+            "file": "songguo-network-plus-android-0.8.1.apk",
+            "url": "/downloads/songguo-network-plus-android-0.8.1.apk",
+            "size_bytes": 61920344,
+            "sha1": "03bc1ddc78dd2732fefb3476f878f404b039cf48",
+            "modified_at": "2026-12-20T02:53:43+00:00"
+        },
+        {
+            "product": "songguo-network-plus",
+            "platform": "android",
+            "version": "0.8.0",
+            "file": "songguo-network-plus-android-0.8.0.apk",
+            "url": "/downloads/songguo-network-plus-android-0.8.0.apk",
+            "size_bytes": 61920340,
+            "sha1": "1e20065ebb54abd8642dbe8591b07767698e9de3",
+            "modified_at": "2026-12-20T01:40:40+00:00"
+        },
+        {
+            "product": "songguo-network-plus",
+            "platform": "android",
+            "version": "0.7.10",
+            "file": "songguo-network-plus-android-0.7.10.apk",
+            "url": "/downloads/songguo-network-plus-android-0.7.10.apk",
+            "size_bytes": 61082232,
+            "sha1": "057b0745513332a55c8b4a25c4d11b3aa80baa39",
+            "modified_at": "2026-12-19T14:06:07+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "windows",
+            "version": "1.3.200",
+            "file": "songguo-network-windows-v1.3.200.zip",
+            "url": "/downloads/songguo-network-windows-v1.3.200.zip",
+            "size_bytes": 76456153,
+            "sha1": "b2d9923f043b40901723d9964e7b312d56956cb9",
+            "modified_at": "2026-12-24T03:44:36+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "windows",
+            "version": "1.3.200",
+            "file": "songguo-network-windows-v1.3.200.zip.sha256",
+            "url": "/downloads/songguo-network-windows-v1.3.200.zip.sha256",
+            "size_bytes": 103,
+            "sha1": "b48f187407029d9842a1a6f6155612f0ddb8ea8c",
+            "modified_at": "2026-12-24T03:44:36+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "windows",
+            "version": "1.3.199",
+            "file": "songguo-network-windows-v1.3.199.zip",
+            "url": "/downloads/songguo-network-windows-v1.3.199.zip",
+            "size_bytes": 76508264,
+            "sha1": "cef35a4dc947df9f6699570aa3635c6e07847142",
+            "modified_at": "2026-12-23T05:49:14+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "windows",
+            "version": "1.3.198",
+            "file": "songguo-network-windows-v1.3.198.zip",
+            "url": "/downloads/songguo-network-windows-v1.3.198.zip",
+            "size_bytes": 76499324,
+            "sha1": "6c34713ebbb4c0d9a1ac0f0cca11a55babe74c2d",
+            "modified_at": "2026-12-23T01:45:58+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "windows",
+            "version": "1.3.198",
+            "file": "songguo-network-windows-v1.3.198.zip.sha256",
+            "url": "/downloads/songguo-network-windows-v1.3.198.zip.sha256",
+            "size_bytes": 103,
+            "sha1": "b64a4fcf800aae589aa1408b9e5e4243fca35f7b",
+            "modified_at": "2026-12-23T01:56:44+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "windows",
+            "version": "1.3.197",
+            "file": "songguo-network-windows-v1.3.197.zip",
+            "url": "/downloads/songguo-network-windows-v1.3.197.zip",
+            "size_bytes": 76500750,
+            "sha1": "e0ce10f700c9517909402010622d27bf8c9447c0",
+            "modified_at": "2026-12-22T18:42:32+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "windows",
+            "version": "1.3.197",
+            "file": "songguo-network-windows-v1.3.197.zip.sha256",
+            "url": "/downloads/songguo-network-windows-v1.3.197.zip.sha256",
+            "size_bytes": 103,
+            "sha1": "0b732463c7521b45cbdd95f32bd3ba052a6da49d",
+            "modified_at": "2026-12-22T18:42:41+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "windows",
+            "version": "1.3.196",
+            "file": "songguo-network-windows-v1.3.196.zip",
+            "url": "/downloads/songguo-network-windows-v1.3.196.zip",
+            "size_bytes": 76492603,
+            "sha1": "5109336984656f17b2a47eb8e96e5eb5430d9f41",
+            "modified_at": "2026-12-22T17:48:14+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "windows",
+            "version": "1.3.182",
+            "file": "songguo-network-windows-v1.3.182.zip",
+            "url": "/downloads/songguo-network-windows-v1.3.182.zip",
+            "size_bytes": 76370513,
+            "sha1": "850a0526dcd1f3e764da1931f6ccc494e1aeb61e",
+            "modified_at": "2026-12-20T14:19:38+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "windows",
+            "version": "1.3.181",
+            "file": "songguo-network-windows-v1.3.181.zip",
+            "url": "/downloads/songguo-network-windows-v1.3.181.zip",
+            "size_bytes": 76369253,
+            "sha1": "7e2cb1b5b60273dd3a8171e170c521e9513dcaf3",
+            "modified_at": "2026-12-20T03:47:40+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "other",
+            "version": "1.3.187",
+            "file": "songguo-network-linux-v1.3.187.tar.gz",
+            "url": "/downloads/songguo-network-linux-v1.3.187.tar.gz",
+            "size_bytes": 745428,
+            "sha1": "c2f6202b801f5fbc79d1ecb873b7839bd58088e8",
+            "modified_at": "2026-12-21T20:00:52+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "other",
+            "version": "1.3.187",
+            "file": "songguo-network-linux-v1.3.187.tar.gz.sha256",
+            "url": "/downloads/songguo-network-linux-v1.3.187.tar.gz.sha256",
+            "size_bytes": 104,
+            "sha1": "71868ac58a5f42e946f08746f7dec4d82557ea25",
+            "modified_at": "2026-12-21T20:01:03+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "other",
+            "version": "1.3.184",
+            "file": "songguo-network-linux-v1.3.184.tar.gz",
+            "url": "/downloads/songguo-network-linux-v1.3.184.tar.gz",
+            "size_bytes": 712932,
+            "sha1": "e500119da593ba53aba0996165c8f979308f4a96",
+            "modified_at": "2026-12-21T18:27:31+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "other",
+            "version": "1.3.184",
+            "file": "songguo-network-linux-v1.3.184.tar.gz.sha256",
+            "url": "/downloads/songguo-network-linux-v1.3.184.tar.gz.sha256",
+            "size_bytes": 104,
+            "sha1": "eac13025d89234a074e795dfaf561db6b7a2a907",
+            "modified_at": "2026-12-21T18:49:54+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "other",
+            "version": "1.3.183",
+            "file": "songguo-network-linux-v1.3.183.tar.gz",
+            "url": "/downloads/songguo-network-linux-v1.3.183.tar.gz",
+            "size_bytes": 705187,
+            "sha1": "d24a13c20c9b294f468a8495f9e5e702d9824e5d",
+            "modified_at": "2026-12-21T18:05:15+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "other",
+            "version": "1.3.183",
+            "file": "songguo-network-linux-v1.3.183.tar.gz.sha256",
+            "url": "/downloads/songguo-network-linux-v1.3.183.tar.gz.sha256",
+            "size_bytes": 108,
+            "sha1": "a104a3115ab4cf5d3089c2bcea8ffb4c4a403379",
+            "modified_at": "2026-12-21T18:12:17+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "other",
+            "version": "1.3.182",
+            "file": "songguo-network-linux-v1.3.182.tar.gz",
+            "url": "/downloads/songguo-network-linux-v1.3.182.tar.gz",
+            "size_bytes": 702870,
+            "sha1": "f0668e455a64092d1485e65484e228f96de7fb64",
+            "modified_at": "2026-12-21T15:49:53+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "other",
+            "version": "1.3.182",
+            "file": "songguo-network-linux-v1.3.182.tar.gz.sha256",
+            "url": "/downloads/songguo-network-linux-v1.3.182.tar.gz.sha256",
+            "size_bytes": 107,
+            "sha1": "4f4111c6eca7320be6f319bda9d4000a58104dff",
+            "modified_at": "2026-12-21T15:49:58+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "android",
+            "version": "0.8.10",
+            "file": "songguo-network-android-0.8.10.apk",
+            "url": "/downloads/songguo-network-android-0.8.10.apk",
+            "size_bytes": 64673906,
+            "sha1": "301de02a82e28d3670880178a81849a05d448089",
+            "modified_at": "2026-12-21T10:09:34+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "android",
+            "version": "0.8.8",
+            "file": "songguo-network-android-0.8.8.apk",
+            "url": "/downloads/songguo-network-android-0.8.8.apk",
+            "size_bytes": 64673902,
+            "sha1": "33e41e86d67886314e9a76ae72ca5d1ce36ead1c",
+            "modified_at": "2026-12-21T08:21:46+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "android",
+            "version": "0.8.5",
+            "file": "songguo-network-android-0.8.5.apk",
+            "url": "/downloads/songguo-network-android-0.8.5.apk",
+            "size_bytes": 64657518,
+            "sha1": "e30e68b95407471ebbcc06e40823c23427a91db4",
+            "modified_at": "2026-12-20T14:21:48+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "android",
+            "version": "0.8.4",
+            "file": "songguo-network-android-0.8.4.apk",
+            "url": "/downloads/songguo-network-android-0.8.4.apk",
+            "size_bytes": 64657518,
+            "sha1": "0358a5a35c9828da0d74bbe3ff49409e1a5f793d",
+            "modified_at": "2026-12-20T11:36:03+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "android",
+            "version": "0.8.3",
+            "file": "songguo-network-android-0.8.3.apk",
+            "url": "/downloads/songguo-network-android-0.8.3.apk",
+            "size_bytes": 64657518,
+            "sha1": "e2e26f48d8c24559b369de20475c828a40aea7ec",
+            "modified_at": "2026-12-20T10:12:31+00:00"
+        },
+        {
+            "product": "songguo-network",
+            "platform": "android",
+            "version": "0.8.2",
+            "file": "songguo-network-android-0.8.2.apk",
+            "url": "/downloads/songguo-network-android-0.8.2.apk",
+            "size_bytes": 62444319,
+            "sha1": "72e78784d7fdfe9ec3305a53a42c1ea8cd047fd4",
+            "modified_at": "2026-12-20T03:47:40+00:00"
+        },
+        {
+            "product": "songguo-kefu",
+            "platform": "android",
+            "version": "1.0.6",
+            "file": "songguo-kefu-1.0.6.apk",
+            "url": "/downloads/songguo-kefu-1.0.6.apk",
+            "size_bytes": 377398,
+            "sha1": "eda52103720d23b878d88c78a469957d00920b05",
+            "modified_at": "2026-12-20T13:45:17+00:00"
+        },
+        {
+            "product": "songguo-kefu",
+            "platform": "android",
+            "version": "1.0.4",
+            "file": "songguo-kefu-1.0.4.apk",
+            "url": "/downloads/songguo-kefu-1.0.4.apk",
+            "size_bytes": 373302,
+            "sha1": "47ad89e1a83f3611df9309202d27aae32d2f6978",
+            "modified_at": "2026-12-20T13:13:08+00:00"
+        },
+        {
+            "product": "songguo-kefu",
+            "platform": "android",
+            "version": "1.0.3",
+            "file": "songguo-kefu-1.0.3.apk",
+            "url": "/downloads/songguo-kefu-1.0.3.apk",
+            "size_bytes": 283187,
+            "sha1": "88577f2659bac27d47360bd873e85ac4ccc99446",
+            "modified_at": "2026-12-19T16:43:35+00:00"
+        },
+        {
+            "product": "songguo-admin",
+            "platform": "android",
+            "version": "1.0.0",
+            "file": "songguo-admin-android-1.0.0.apk",
+            "url": "/internal/admin/songguo-admin-android-1.0.0.apk",
+            "size_bytes": 74216,
+            "sha1": "3624780f242a831a331f960e81fb435c31c6c74e",
+            "modified_at": "2026-12-20T01:40:40+00:00"
+        },
+        {
+            "product": "songguo",
+            "platform": "windows",
+            "version": "1.15.0",
+            "file": "songguo-matrix-windows-v1.15.0.zip",
+            "url": "/downloads/songguo-matrix-windows-v1.15.0.zip",
+            "size_bytes": 205451138,
+            "sha1": "1146f77ba61b6e5c0be5d96f90d0b0202ba71be2",
+            "modified_at": "2026-12-24T01:57:28+00:00"
+        },
+        {
+            "product": "songguo",
+            "platform": "windows",
+            "version": "1.15.0",
+            "file": "songguo-matrix-windows-v1.15.0.zip.sha256",
+            "url": "/downloads/songguo-matrix-windows-v1.15.0.zip.sha256",
+            "size_bytes": 101,
+            "sha1": "f82fe28fcd038308d463deb7409c2e0f9d813984",
+            "modified_at": "2026-12-24T01:57:57+00:00"
+        },
+        {
+            "product": "songguo",
+            "platform": "windows",
+            "version": "1.14.0",
+            "file": "songguo-matrix-windows-v1.14.0.zip",
+            "url": "/downloads/songguo-matrix-windows-v1.14.0.zip",
+            "size_bytes": 205360555,
+            "sha1": "1ead14f900bb625f109a533dae73ca90e99abcd6",
+            "modified_at": "2026-12-23T17:46:41+00:00"
+        },
+        {
+            "product": "songguo",
+            "platform": "windows",
+            "version": "1.14.0",
+            "file": "songguo-matrix-windows-v1.14.0.zip.sha256",
+            "url": "/downloads/songguo-matrix-windows-v1.14.0.zip.sha256",
+            "size_bytes": 101,
+            "sha1": "1ea66ce20da9487a6e6baaf4b11ed1f9e6306cfe",
+            "modified_at": "2026-12-23T17:46:41+00:00"
+        },
+        {
+            "product": "songguo",
+            "platform": "windows",
+            "version": "1.11.6",
+            "file": "songguo-matrix-windows-v1.11.6.zip",
+            "url": "/downloads/songguo-matrix-windows-v1.11.6.zip",
+            "size_bytes": 205293521,
+            "sha1": "84fd1dae75f0148a9c4076207d68652f301f0a01",
+            "modified_at": "2026-12-23T02:05:27+00:00"
+        },
+        {
+            "product": "songguo",
+            "platform": "windows",
+            "version": "1.11.6",
+            "file": "songguo-matrix-windows-v1.11.6.zip.sha256",
+            "url": "/downloads/songguo-matrix-windows-v1.11.6.zip.sha256",
+            "size_bytes": 101,
+            "sha1": "7983bced99a6914b8e1ca3069b7b4cc23236277c",
+            "modified_at": "2026-12-23T02:59:51+00:00"
+        },
+        {
+            "product": "songguo",
+            "platform": "windows",
+            "version": "1.9.6",
+            "file": "songguo-matrix-windows-v1.9.6.zip",
+            "url": "/downloads/songguo-matrix-windows-v1.9.6.zip",
+            "size_bytes": 119475251,
+            "sha1": "7b1c1ee060e9b4451fa7a48fc298b6a7747c4909",
+            "modified_at": "2026-12-22T07:02:20+00:00"
+        },
+        {
+            "product": "songguo",
+            "platform": "windows",
+            "version": "1.9.5",
+            "file": "songguo-matrix-windows-v1.9.5.zip",
+            "url": "/downloads/songguo-matrix-windows-v1.9.5.zip",
+            "size_bytes": 101109279,
+            "sha1": "c01e5b0d588b433cefeef386a166958288954d1e",
+            "modified_at": "2026-12-22T05:37:50+00:00"
+        },
+        {
+            "product": "songguo",
+            "platform": "windows",
+            "version": "1.2.2",
+            "file": "songguo-chuhai-windows-v1.2.2.zip",
+            "url": "/downloads/songguo-chuhai-windows-v1.2.2.zip",
+            "size_bytes": 53296760,
+            "sha1": "402fc836c0bc6b97f1dfb5903fce5081ef5a5588",
+            "modified_at": "2026-12-23T00:48:02+00:00"
+        },
+        {
+            "product": "songguo",
+            "platform": "other",
+            "version": "1.2.2",
+            "file": "songguo-chuhai-linux-v1.2.2.tar.gz",
+            "url": "/downloads/songguo-chuhai-linux-v1.2.2.tar.gz",
+            "size_bytes": 38904344,
+            "sha1": "e199ddf82777e1de26abc5397b8032129ff2730e",
+            "modified_at": "2026-12-23T00:56:56+00:00"
+        },
+        {
+            "product": "songguo",
+            "platform": "android",
+            "version": "1.2.2",
+            "file": "songguo-chuhai-android-v1.2.2.apk",
+            "url": "/downloads/songguo-chuhai-android-v1.2.2.apk",
+            "size_bytes": 36999981,
+            "sha1": "109b357df9255d2efa6e39cb630e4940878d037f",
+            "modified_at": "2026-12-23T01:34:21+00:00"
+        }
+    ]
+}
